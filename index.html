@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./favicon/my_icon.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- cloud /date /time -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Windows OS</title>
+</head>
+
+<body>
+
+    <!-- shoutdown video -->
+    <video id="shoutdown" autoplay muted src="./background/shout down.mp4"></video>
+
+    <!-- brightness -->
+    <div id="brightness"></div>
+
+    <!-- desk top main screen -->
+    <div class="desktop-screen">
+
+        <!-- refresh -->
+        <div id="refresh"></div>
+
+        <!-- background video -->
+        <video id="backgroundVideo" autoplay muted>
+            <source src="./background/video.webm" type="video/webm" />
+        </video>
+        <!-- music/audio -->
+        <!-- <audio id="player" src="./song/Kal Ho Naa Ho - Shahrukh Khan.mp3" controls></audio> -->
+
+        <!-- ////////////////////////////////////////////////////////////// -->
+        <!-- this pc main screen-->
+        <div class="mainScreen">
+            <div class="deskTop-apps" id="desktop-thispc">
+                <img src="./icons/thispc.png" alt="thispc">
+                <span>This PC</span>
+            </div>
+            <div class="deskTop-apps" id="desktop-shey">
+                <a class="link" href="https://www.sheryians.com/">
+                    <img src="https://ik.imagekit.io/sheryians/Sheryians_logo_EzwgcppnD" alt="sheryians">
+                    <span>Sheryians Coding School</span>
+                </a>
+            </div>
+
+            <div class="deskTop-apps" id="desktop-terminal">
+                <img src="./icons/terminal.png" alt="terminal">
+                <span>Terminal</span>
+            </div>
+            <div class="deskTop-apps" id="desktop-terminal">
+                <img src="./icons/recycle-bin.png" alt="recycle">
+                <span>Recycle Bin</span>
+            </div>
+        </div>
+        <!-- ////////////////////////////////////////////////////////////// -->
+
+        <!-- ////////////////////////////////////////////////////////////// -->
+        <!-- desktop custom context menu -->
+        <div id="customMenu">
+            <ul>
+                <li id="createFolderOption">
+                    <i class="ri-folder-6-fill"></i>
+                    New Folder
+                </li>
+                <li id="createFileOption">
+                    <i class="ri-file-3-fill"></i>
+                    New File
+                </li>
+
+                <div id="line"></div>
+
+                <li id="refreshOption">
+                    <i class="ri-refresh-line"></i>
+                    Refresh
+                </li>
+                <li id="moreOption">More
+                    <i class="ri-arrow-right-s-fill"></i>
+                </li>
+            </ul>
+        </div>
+        <!-- ////////////////////////////////////////////////////////////// -->
+
+        <!-- ////////////////////////////////////////////////////////////// -->
+        <!-- file context meu -->
+        <div id="fileMenu">
+            <ul>
+                <li id="openOption">
+                    <i class="ri-folder-open-fill"></i>
+                    Open
+                </li>
+                <li id="renameOption">
+                    Rename
+                </li>
+                <div id="line"></div>
+                <li id="cutOption">
+                    <i class="ri-scissors-cut-line"></i>
+                    Cut
+                </li>
+                <li id="copyOption">
+                    <i class="ri-file-copy-fill"></i>
+                    Copy
+                </li>
+                <li id="pasteOption">
+                    Paste
+                </li>
+            </ul>
+        </div>
+        <!-- ////////////////////////////////////////////////////////////// -->
+
+        <!-- ////////////////////////////////////////////////////////////// -->
+        <!-- windows start tab -->
+        <div class="opentab" id="winStartTab">
+            <div class="upper-section">
+                <!-- search -->
+                <div class="win-search">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" placeholder="Search for app, settings, and documents" />
+                </div>
+                <div class="pinnedSec">
+                    <!-- pinned ttitle -->
+                    <div class="pin-text">
+                        <h2>Pinned</h2>
+                        <div class="pin-all">
+                            <p>All</p>
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+                    </div>
+                    <!-- pinned all apps -->
+                    <div class="pinned-allapps">
+                        <div class="apps app-edge">
+                            <img src="./icons/edge.svg" alt="">
+                            <span>Edge</span>
+                        </div>
+                        <div class="apps app-photos">
+                            <img src="./icons/photos.svg" alt="">
+                            <span>Photos</span>
+                        </div>
+                        <div class="apps app-setting">
+                            <img src="./icons/setting.svg" alt="">
+                            <span>Setting</span>
+                        </div>
+                        <div class="apps app-calculator">
+                            <img src="./icons/calcy.png" alt="">
+                            <span>Calculator</span>
+                        </div>
+                        <div class="apps app-clock">
+                            <img src="./icons/clock.png" alt="">
+                            <span>clock</span>
+                        </div>
+                        <div class="apps app-notepad">
+                            <img src="./icons/notepad.png" alt="">
+                            <span>Notepad</span>
+                        </div>
+                        <div class="apps app-paint">
+                            <img src="./icons/paint.svg" alt="">
+                            <span>Paint</span>
+                        </div>
+                        <div class="apps app-explore">
+                            <img src="./icons/fileexplore.png" alt="">
+                            <span>File Explorer</span>
+                        </div>
+                        <div class="apps app-film&tv">
+                            <img src="./icons/film&tv.svg" alt="">
+                            <span>Film $ TV</span>
+                        </div>
+                        <div class="apps app-store">
+                            <img src="./icons/microsoftstore.svg" alt="">
+                            <span>Microsoft Store</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recommendSec">
+                    <!-- recommended -->
+                    <div class="recommend-text">
+                        <h2>Recommended</h2>
+                        <div class="pin-all">
+                            <p>More</p>
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+                    </div>
+                    <!-- recommended apps -->
+                    <div class="recommend-apps">
+                        <div class="apps app-forza">
+                            <img src="./icons/insta.svg" alt="">
+                            <div class="apps-content">
+                                <span>Instagram</span>
+                                <small>Recently added</small>
+                            </div>
+                        </div>
+                        <div class="apps app-yotube">
+                            <img src="./icons/youtube.svg" alt="">
+                            <div class="apps-content">
+                                <span>YouTube</span>
+                                <small>Frequently used app</small>
+                            </div>
+                        </div>
+                        <div class="apps app-vscode">
+                            <img src="https://ik.imagekit.io/sheryians/Sheryians_logo_EzwgcppnD" alt="">
+                            <div class="apps-content">
+                                <span>Sheryians Coding School</span>
+                                <small>Frequently used app</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- lower section -->
+            <div class="lower-section">
+                <div class="admin">
+                    <!-- admin -->
+                    <div class="admin-profile">
+                        <img src="./icons/admin-profile.gif" alt="">
+                        <h4>suraj patgar</h4>
+                    </div>
+                    <!-- shortcut tools -->
+                    <div class="shortcut-tools">
+                        <div class="theme">
+                            <div class="theme-icons">
+                                <i class="ri-sun-line" id="themeIcon"></i>
+                            </div>
+                        </div>
+                        <div class="setting-icon">
+                            <i class="ri-settings-3-line"></i>
+                        </div>
+                        <div class="power-icon">
+                            <i class="ri-shut-down-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ////////////////////////////////////////////////////////////// -->
+
+        <!-- notification tab -->
+        <div id="notificationTab" class="notifyTab">
+            <div id="notifyTopTab">
+                <div id="notifyText">
+                    <p>Notifications</p>
+                    <i class="ri-notification-snooze-line"></i>
+                </div>
+
+                <div id="musicPlayer">
+
+                </div>
+            </div>
+            <div id="notifyDownTab">
+                <div id="day">
+                    <p>day, date month</p>
+                    <i class="ri-arrow-up-s-line"></i>
+                </div>
+                <div id="clock">
+                    <h2>Clock 1</h2>
+                    <p>00:00</p>
+                </div>
+                <div id="focus">
+                    <i id="sub" class="ri-subtract-fill"></i>
+                    <h2>30</h2> <span>min</span>
+                    <i id="add" class="ri-add-line"></i>
+
+                    <div id="runFocus">
+                        <i class="ri-play-large-fill"></i>
+                        <p>Focus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- //////////////////////////////////////////////////////////////// -->
+        <div class="wsbStatus">
+            <div class="connects">
+
+                <div class="wifi connectsTools">
+                    <div class="icons">
+                        <i class="ri-wifi-line"></i>
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                    <span>WIIFI</span>
+                </div>
+                <div class="bluetooth connectsTools">
+                    <div class="icons">
+                        <i class="ri-bluetooth-line"></i>
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                    <span>Bluetooth</span>
+                </div>
+                <div class="hotspot connectsTools">
+                    <div class="icons">
+                        <i class="ri-base-station-line"></i>
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                    <span>Hotspot</span>
+                </div>
+                <div class="nearbysharing connectsTools">
+                    <div class="icons">
+                        <i class="ri-share-forward-box-line"></i>
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                    <span>Nearby Sharing</span>
+                </div>
+                <div class="cast connectsTools">
+                    <div class="icons">
+                        <i class="ri-cast-line"></i>
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                    <span>Cast</span>
+                </div>
+
+            </div>
+
+            <!-- ^^^^^^^^^^^^^^^^^^^^^^^^ -->
+            <div class="line"></div>
+            <!-- ^^^^^^^^^^^^^^^^^^^^^^^^ -->
+            <div class="control">
+
+                <div class="brightness">
+                    <i class="ri-sun-line"></i>
+                    <input type="range" id="opacitySlider" min="0" max="0.8" step="0.01" value="0">
+                </div>
+                <div class="volume">
+                    <!-- <i class="ri-volume-up-line"></i>
+                    <input type="range" id="opacitySlider" min="0" max="1" step="0.01" value=".5"> -->
+                     <audio id="player" src="./song/Mayavi-KannadaMaza.Com.mp3" controls></audio>
+                </div>
+            </div>
+
+            <!-- ^^^^^^^^^^^^^^^^^^^^^^^^ -->
+            <div class="batteryStatus">
+
+                <div class="battery">
+                    <div id="btryIndicator"></div>
+                    <div class="btryPercent">
+                        <span>--%</span>
+                    </div>
+                </div>
+                <i class="ri-settings-4-line"></i>
+
+            </div>
+        </div>
+
+        <!-- //////////////////////////////////////////////////////////////// -->
+        <div class="taskBarArrowTab">
+            
+        </div>
+
+        <!-- ////////////////////////////////////////////////////////////////// -->
+        <!-- open this pc / file explorer -->
+        <div class="windowApps desk-file" id="folderWindow">
+            <div class="window-header" id="window-header">
+                <div id="fileName">
+                    <img src="./icons/thispc.png" alt="">
+                    <span>This PC</span>
+                    <i id="fileClose" class="ri-close-large-line"></i>
+                </div>
+
+                <div id="btns">
+                    <button>
+                        <i class="ri-subtract-line"></i>
+                    </button>
+                    <button>
+                        <i id="multySize" class="ri-checkbox-multiple-blank-line"></i>
+                    </button>
+                    <button>
+                        <i id="close" class="ri-close-large-line"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="filedetailSec">
+                <div id="fileIcons">
+                    <i class="ri-arrow-left-line"></i>
+                    <i class="ri-arrow-right-line"></i>
+                    <i class="ri-arrow-up-line"></i>
+                    <i class="ri-restart-line"></i>
+                </div>
+
+                <div id="inDetail">
+                    <i class="ri-computer-line"></i>
+                    <i class="ri-arrow-right-s-line"></i>
+                    <span>This PC</span>
+                    <i class="ri-arrow-right-s-line"></i>
+                </div>
+
+                <div id="scanIcon">
+                    <input type="text" placeholder="Search This PC">
+                    <i class="ri-search-line"></i>
+                </div>
+            </div>
+
+            <div id="line"></div>
+
+            <div id="otherDetails">
+                <div id="leftDetail">
+                    <div id="new">
+                        <i class="ri-add-circle-line"></i>
+                        <span>New <i class="ri-arrow-down-s-fill"></i></span>
+                    </div>
+
+                    <div id="h-line"></div>
+
+                    <div id="otherTools">
+                        <i class="ri-scissors-2-line"></i>
+                        <i class="ri-file-copy-line"></i>
+                        <i class="ri-file-list-line"></i>
+                        <i class="ri-pages-line"></i>
+                        <i class="ri-share-forward-box-fill"></i>
+                        <i class="ri-delete-bin-line"></i>
+                    </div>
+
+                    <div id="h-line"></div>
+
+                    <din id="sortView">
+                        <div id="sort">
+                            <i class="ri-arrow-up-down-line"></i>
+                            <span>Sort <i class="ri-arrow-down-s-fill"></i></span>
+                        </div>
+                        <div id="view">
+                            <i class="ri-list-indefinite"></i>
+                            <span>View <i class="ri-arrow-down-s-fill"></i></span>
+                        </div>
+                    </din>
+
+                    <div id="h-line"></div>
+
+                    <div id="more">
+                        <i class="ri-more-fill"></i>
+                    </div>
+
+                </div>
+
+                <din id="rightDetail">
+                    <i class="ri-list-unordered"></i>
+                    <span>Details</span>
+                </din>
+            </div>
+
+            <div id="line"></div>
+
+            <div id="windowContent">
+                <div class="window-leftContent">
+                    <div id="home" class="pointer fileMenuFolder">
+                        <img src="./icons/home.svg" alt="">
+                        <small>Home</small>
+                    </div>
+                    <div id="gallery" class="pointer fileMenuFolder">
+                        <img src="./icons/gallery.png" alt="">
+                        <small>Gallery</small>
+                    </div>
+                    <div id="onedrive" class="pointer fileMenuFolder">
+                        <img src="./icons/onedrive.svg" alt="">
+                        <small>suraj - Personal</small>
+                    </div>
+
+                    <div id="line"></div>
+
+                    <div id="desktop" class="pointer fileMenuFolder">
+                        <img src="./icons/desktop.png" alt="">
+                        <small>Desktop</small>
+                    </div>
+                    <div id="downloads" class="pointer fileMenuFolder">
+                        <img src="./icons/download.png" alt="">
+                        <small>Downloads</small>
+                    </div>
+                    <div id="documents" class="pointer fileMenuFolder">
+                        <img src="./icons/documents.png" alt="">
+                        <small>Documents</small>
+                    </div>
+                    <div id="picture" class="pointer fileMenuFolder">
+                        <img src="./icons/picture.svg" alt="">
+                        <small>Pictures</small>
+                    </div>
+                    <div id="music" class="pointer fileMenuFolder">
+                        <img src="./icons/music.png" alt="">
+                        <small>Music</small>
+                    </div>
+                    <div id="video" class="pointer fileMenuFolder">
+                        <img src="./icons/video.png" alt="">
+                        <small>Videos</small>
+                    </div>
+
+                    <div id="line"></div>
+
+                    <div id="thispc" class="pointer fileMenuFolder">
+                        <i id="down-arrow" class="ri-arrow-down-s-line"></i>
+                        <img src="./icons/thispc.png" alt="">
+                        <small>This PC</small>
+                    </div>
+                    <div id="osC" class="pointer fileMenuFolder">
+                        <i id="left-arrow" class="ri-arrow-right-s-line"></i>
+                        <img src="./icons/c-drive.png" alt="">
+                        <small>OS (C:)</small>
+                    </div>
+                    <div id="magnetar" class="pointer fileMenuFolder">
+                        <i id="left-arrow" class="ri-arrow-right-s-line"></i>
+                        <img src="./icons/d-drive.png" alt="">
+                        <small>Magnetar (D:)</small>
+                    </div>
+
+                </div>
+
+                <div id="longh-line"></div>
+
+                <div class="window-rightContent">
+                    <div id="smalheading">
+                        <i class="ri-arrow-down-s-line"></i>
+                        <small>Devices & drivers</small>
+                    </div>
+
+                    <div id="drivers">
+                        <div id="cDrive" class="fileMenuFolder">
+                            <img src="./icons/c-drive.png" alt="">
+                            <div id="drive-details">
+                                <span>OS (C:)</span>
+                                <div class="storageOuterBar">
+                                    <div class="strageInnerBar"></div>
+                                </div>
+                                <span>220.7 GB free of 225 GB</span>
+                            </div>
+                        </div>
+
+                        <div id="dDrive" class="fileMenuFolder">
+                            <img src="./icons/d-drive.png" alt="">
+                            <div id="drive-details">
+                                <span>Magnetar (D:)</span>
+                                <div class="storageOuterBar">
+                                    <div class="strageInnerBar"></div>
+                                </div>
+                                <span>100.2 GB free of 225 GB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="explorerFooter">
+                <p>2 items |</p>
+                <div class="footerIcon">
+                    <i class="ri-file-list-line"></i>
+                    <i class="ri-macbook-line"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- ////////////////////////////////////////////////////////////////////// -->
+        <!-- vs code tab -->
+        <div class="windowApps vsCodeTab">
+            <div class="vsHeader">
+                <div class="vsLeftHeader">
+                    <img src="./icons/vscode.svg" alt="vs-ode">
+                    <span>File</span>
+                    <span>Edit</span>
+                    <span>Selection</span>
+                    <span>View</span>
+                    <span>Go</span>
+                    <span>Run</span>
+                    <span>Terminal</span>
+                    <span>Help</span>
+
+                    <div class="vsHeaderArrow">
+                        <i class="ri-arrow-left-line"></i>
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+
+                    <div class="vsSearch">
+                        <i class="ri-search-line"></i>
+                        <p>newWindowsOs</p>
+                    </div>
+
+                    <div class="vsCopilot">
+                        <i class="ri-copilot-fill"></i>
+                        <i class="down ri-arrow-down-s-line"></i>
+                    </div>
+                </div>
+
+                <div class="vsRightHeader">
+
+                    <div class="vsLayout">
+                        <i class="ri-layout-2-line"></i>
+                        <i class="ri-layout-left-line"></i>
+                        <i class="ri-layout-bottom-line"></i>
+                        <i class="ri-layout-right-line"></i>
+                    </div>
+
+                    <div class="vsClose">
+                        <i class="ri-subtract-line"></i>
+                        <i id="vsResize" class="ri-checkbox-multiple-blank-line"></i>
+                        <i id="vsCloseBtn" class="ri-close-large-line"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
+            <div class="vsBody">
+                <div class="vsFileSec">
+                    <div class="vsFiles">
+                        <div class="workFiles">
+                            <i id="file" class="ri-file-3-line"></i>
+                            <i class="ri-search-line"></i>
+                            <i class="ri-git-branch-line"></i>
+                            <i class="ri-bug-line"></i>
+                            <i class="ri-apps-2-ai-line"></i>
+                            <i class="ri-computer-line"></i>
+                        </div>
+
+                        <div class="vsAdmin">
+                            <i class="ri-account-circle-line"></i>
+                            <i class="ri-settings-5-line"></i>
+                        </div>
+                    </div>
+
+                    <div class="verticalLine"></div>
+
+                    <div class="vsExploreSec">
+                        <div class="exploreHead">
+                            <p>EXPLORER</p>
+                            <i class="ri-more-line"></i>
+                        </div>
+
+                        <div class="vsNewFolder">
+                            <i class="ri-arrow-right-s-line"></i>
+                            <p>NEW FOLDER</p>
+                        </div>
+
+                        <div class="horizontalLine"></div>
+
+                        <div class="vsOutliner">
+                            <i class="ri-arrow-right-s-line"></i>
+                            <p>OUTLINE</p>
+                        </div>
+
+                        <div class="horizontalLine"></div>
+
+                        <div class="vsTimeLine">
+                            <i class="ri-arrow-right-s-line"></i>
+                            <p>TIMELINE</p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
+                <div class="vsWorkSection">
+                    <div class="workHead">
+                        <div class="vsFileName">
+                            <img src="./icons/vscode.svg" alt="vsIcon">
+                            <p>Welcome</p>
+                            <i class="ri-close-large-line"></i>
+                        </div>
+
+                        <div class="otherTools">
+                            <i class="ri-play-large-line"></i>
+                            <i class="ri-layout-column-line"></i>
+                            <i class="ri-more-line"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="horizontalLine"></div>
+
+                    <div class="codeSpace">
+                        <textarea type="text" placeholder="Write your magic here..."></textarea>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ -->
+            <div class="vsFooter">
+                <div class="leftFooter">
+                    <i id="code" class="ri-code-ai-fill"></i>
+                    <div class="errors">
+                        <i class="ri-close-circle-line"></i>
+                        <p>0</p>
+                        <i class="ri-alert-line"></i>
+                        <p>0</p>
+                    </div>
+                </div>
+
+                <div class="rightFooter">
+                    <i class="ri-copilot-fill"></i>
+                    <div class="goLive">
+                        <i class="ri-gps-line"></i>
+                        <p>Go Live</p>
+                    </div>
+                    <i class="ri-notification-3-line"></i>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- //////////////////////////////////////////////////////////////////////////// -->
+        <!-- brave browser -->
+        <div class="windowApps braveBrowser">
+            <div class="braveHeader">
+                <div class="newTab">
+                    <h2>New Tab</h2>
+                    <i class="ri-close-large-line"></i>
+                </div>
+
+                <div class="closeBrowser">
+                    <i class="ri-subtract-line"></i>
+                    <i id="braveResize" class="ri-file-copy-line"></i>
+                    <i id="braveCloseBtn" class="ri-close-large-line"></i>
+                </div>
+            </div>
+
+            <div class="braveSearch">
+                <div class="togglePage">
+                    <i class="ri-arrow-right-wide-line"></i>
+                    <i class="ri-arrow-left-wide-fill"></i>
+                    <i class="ri-restart-line"></i>
+                </div>
+
+                <div class="searchInput">
+                    <input type="text" id="urlInput"
+                        placeholder="Search Brave or typr a URL  [enter- opens in new tab] | [click- icon opens here]" />
+                    <img id="braveImg" src="./icons/brave.svg" alt="">
+                </div>
+
+                <div class="menuMre">
+                    <i class="ri-layout-right-line"></i>
+                    <i class="ri-bard-line"></i>
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+
+            <div class="braveLine"></div>
+
+            <div class="braveResult">
+                <iframe id="browserFrame" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <!-- //////////////////////////////////////////////////////////////////////////// -->
+        <!-- chat gpt -->
+        <div class="windowApps chatGptTab">
+            <div class="gptHeader">
+                <div class="gptIcon">
+                    <img src="./icons/chatgpt.svg" alt="chatGPT">
+                    <p>Chat GPT</p>
+                </div>
+
+                <div class="closeGpt">
+                    <i class="ri-subtract-line"></i>
+                    <i id="gptResize" class="ri-file-copy-line"></i>
+                    <i id="gptCloseBtn" class="ri-close-large-line"></i>
+                </div>
+            </div>
+
+            <div class="gptLine"></div>
+
+            <div class="gptWorkSpace">
+                <giv class="gptTools">
+                    <img src="./icons/chatgpt.svg" alt="chatGPT">
+                    <i class="ri-draft-line"></i>
+                    <i class="ri-search-2-line"></i>
+                    <i class="ri-image-edit-line"></i>
+                </giv>
+
+                <div class="gptLine"></div>
+
+                <div class="chatContainer">
+                    <div class="getPlus">
+                        <i class="ri-shining-fill"></i>
+                        <h2>Get Plus</h2>
+                    </div>
+                    <div class="askGpt">
+                        <div class="chatBox" id="chatBox"></div>
+                        <input class="input" type="text" id="userInput" placeholder="Ask me anything..." />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- //////////////////////////////////////////////////////////// -->
+    <!-- taskbar -->
+    <div class="taskbar">
+        <!-- weather (left)-->
+        <div class="task-weather">
+            <div class="weather-img">
+                <img src="./icons/rain.png" alt="" />
+            </div>
+            <div class="weather-info">
+                <h2>temp°C</h2>
+                <h3>condition</h3>
+            </div>
+        </div>
+        <!-- //////////////////////////////////////////////////////////////////////////////////// -->
+        <!-- task icons  (middle)-->
+        <div class="task-icon">
+            <!-- window icon -->
+            <div class="icons icon-window">
+                <div class="win-img">
+                    <img src="./icons/11windows.svg" alt="#" />
+                </div>
+                <div class="all-title opentab-title">
+                    <div class="title">
+                        <p>Start</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- search icon -->
+            <div class="icons icon-search">
+                <div class="all-title search-title">
+                    <div class="title">
+                        <p>Quick search</p>
+                    </div>
+                </div>
+                <div class="search-input">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" placeholder="Quick search" />
+                </div>
+            </div>
+            <!-- copilot -->
+            <!-- <div class="icons icon-copilot">
+                <div class="all-title copilot-tab">
+                    <div class="copilot-title">
+                        <p>Copilot</p>
+                    </div>
+                </div>
+                <div class="copilot-img">
+                    <img src="./icons/copilot.svg" alt="" />
+                </div>
+            </div> -->
+            <!-- chat gpt -->
+            <div class="icons icon-chatgpt">
+                <div class="all-title chatgpt-tab">
+                    <div class="gpt-title">
+                        <p>ChatGPT</p>
+                    </div>
+                </div>
+                <div class="chatgpt-img">
+                    <img src="./icons/chatgpt.svg" alt="" />
+                </div>
+            </div>
+            <!-- edge browser-->
+            <!-- <div class="icons icon-edge">
+                <div class="all-title edge-tab">
+                    <div class="edge-title">
+                        <p>Edge</p>
+                    </div>
+                </div>
+                <div class="edge-img">
+                    <img src="./icons/edge.svg" alt="" />
+                </div>
+            </div> -->
+            <!-- brave browser-->
+            <div class="icons icon-brave">
+                <div class="all-title brave-tab">
+                    <div class="brave-title">
+                        <p>Brave</p>
+                    </div>
+                </div>
+                <div class="brave-img">
+                    <img src="./icons/brave.svg" alt="" />
+                </div>
+            </div>
+            <!-- vs code -->
+            <div class="icons icon-vscode">
+                <div class="all-title vscode-tab">
+                    <div class="vscode-title">
+                        <p>VS Code</p>
+                    </div>
+                </div>
+                <div class="vscode-img">
+                    <img src="./icons/vscode.svg" alt="" />
+                </div>
+            </div>
+            <!-- file explorer -->
+            <div class="icons icon-fileexplore">
+                <div class="all-title fileexplore-tab">
+                    <div class="fileexplore-title">
+                        <p>File Explore</p>
+                    </div>
+                </div>
+                <div class="explore-img">
+                    <img src="./icons/fileexplore.png" alt="" />
+                </div>
+            </div>
+        </div>
+
+        <!-- date/indicators (right)-->
+        <div class="task-tools">
+            <div class="up-arrow">
+                <i class="ri-arrow-up-s-line"></i>
+            </div>
+
+            <!-- keyboard -->
+            <div class="keyboard">
+                <i class="ri-keyboard-line"></i>
+            </div>
+            <!-- language -->
+            <div class="language">
+                <h2>ENG</h2>
+                <h2>IN</h2>
+            </div>
+            <!-- wifi/sound/battery -->
+            <div class="wsb">
+                <div class="wsb-status">
+                    <!-- <div class="wifi-status"><p></p></div> -->
+                    <div class="volume-status">
+                        <p>--</p>
+                    </div>
+                    <div class="battery-status">
+                        <p>--</p>
+                    </div>
+                </div>
+
+                <div class="wsb-tools">
+                    <div id="wifi-icon"><i class="ri-wifi-line"></i></div>
+                    <div id="volume-icon"><i class="ri-volume-up-line"></i></div>
+                    <div id="battery-icon"></div>
+                </div>
+            </div>
+            <!-- time/date -->
+            <div class="time-date">
+                <!-- time -->
+                <div class="time-ampm">
+                    <div class="time">
+                        <h2>00:00</h2>
+                    </div>
+                    <div class="ampm">
+                        <h2>AM</h2>
+                    </div>
+                </div>
+                <!-- date -->
+                <div class="date">
+                    <h2>00-00-0000</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
